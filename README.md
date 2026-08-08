@@ -1,4 +1,8 @@
+
+
 [Gravity](https://anemy.github.io/gravity/) is a generative art piece.
+
+Click anywhere to generate a new shape.
 
 See Gravity on [Artsable](https://artsable.com):
 [Gravity](https://artsable.com/workspace/5de82cbc9ef5ad001fcdd8f9)
